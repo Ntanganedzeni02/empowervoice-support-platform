@@ -61,3 +61,16 @@ EmpowerVoice is a confidential, AI-powered support platform for survivors of Gen
 ---
 
 ## 📂 Project Structure
+
+
+---
+
+##  Getting Started
+
+### Prerequisites
+
+```bash
+node >= 18.0.0
+npm >= 9.0.0
+postgresql >= 15.0.0
+docker >= 20.0.0
